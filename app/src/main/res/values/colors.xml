@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorBackground">#000000</color>
+    <color name="colorFragmentBackground">#000000</color>
+
+    <!-- Toolbar -->
+    <color name="colorToolbar">#1a282b</color>
+    <color name="colorTextToolbar">#FFFFFF</color>
+
+    <!-- Botones -->
+    <color name="colorButtonBackground">#1a282b</color>
+    <color name="colorButtonText">#FFFFFF</color>
+
+    <!-- TextViews -->
+    <color name="colorTextDefault">#FFFFFF</color>
+    <color name="colorTextHighlight">#03DAC5</color> <!-- opcional para resaltar resultados -->
+</resources>

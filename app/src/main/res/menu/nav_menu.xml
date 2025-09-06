@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_about"
+        android:title="Acerca de" />
+
+    <item
+        android:id="@+id/nav_area"
+        android:title="Área del Triángulo" />
+
+    <item
+        android:id="@+id/nav_aleatorio"
+        android:title="Aleatorio" />
+
+    <item
+        android:id="@+id/nav_binario_decimal"
+        android:title="Binario → Decimal" />
+
+    <item
+        android:id="@+id/nav_hexa_binario"
+        android:title="Hexa → Binario" />
+</menu>

@@ -1,0 +1,44 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorFragmentBackground">
+
+    <!-- Botón generar -->
+    <Button
+        android:id="@+id/btnGenerarNumero"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Generar Número"
+        style="@style/BotonEstilo"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp"/>
+
+    <!-- Número generado -->
+    <TextView
+        android:id="@+id/tvNumeroGenerado"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Número: "
+        style="@style/ResultadoText"
+        app:layout_constraintTop_toBottomOf="@id/btnGenerarNumero"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Mensaje de validación -->
+    <TextView
+        android:id="@+id/tvValidacion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text=""
+        style="@style/ResultadoText"
+        app:layout_constraintTop_toBottomOf="@id/tvNumeroGenerado"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

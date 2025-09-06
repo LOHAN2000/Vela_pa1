@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ToolbarEstilo">
+        <item name="android:background">@color/colorToolbar</item>
+        <item name="android:titleTextColor">@color/colorTextToolbar</item>
+    </style>
+</resources>

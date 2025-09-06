@@ -1,0 +1,78 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorFragmentBackground">
+
+    <!-- Lado A -->
+    <EditText
+        android:id="@+id/etLadoA"
+        style="@style/EditTextEstilo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:backgroundTint="@color/colorButtonText"
+        android:hint="Lado A"
+        android:inputType="numberDecimal"
+        android:password="false"
+        android:textColorHint="#6EF2F2F2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Lado B -->
+    <EditText
+        android:id="@+id/etLadoB"
+        style="@style/EditTextEstilo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:backgroundTint="@color/colorButtonText"
+        android:hint="Lado B"
+        android:inputType="numberDecimal"
+        android:textColorHint="#6EF2F2F2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etLadoA" />
+
+    <!-- Lado C -->
+    <EditText
+        android:id="@+id/etLadoC"
+        style="@style/EditTextEstilo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:backgroundTint="@color/colorButtonText"
+        android:hint="Lado C"
+        android:inputType="numberDecimal"
+        android:textColorHint="#6EF2F2F2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etLadoB" />
+
+    <!-- Botón calcular -->
+    <Button
+        android:id="@+id/btnCalcularArea"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Calcular Área"
+        style="@style/BotonEstilo"
+        app:layout_constraintTop_toBottomOf="@id/etLadoC"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Resultado -->
+    <TextView
+        android:id="@+id/tvResultadoArea"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Área: "
+        style="@style/ResultadoText"
+        app:layout_constraintTop_toBottomOf="@id/btnCalcularArea"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
